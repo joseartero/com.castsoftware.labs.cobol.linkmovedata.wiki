@@ -54,7 +54,7 @@ Configuration requirements:
 - One of the "Save data..." option has to be selected in the Mainframe Analysis Configuration as highlighted in yellow on the drop-down list below
 - Note that "Save data found in copybooks" is not needed.
 
-![Required analysis option "Data to generate"](https://github.com/joseartero/com.castsoftware.labs.cobol.callusingdata/blob/c09f81158b9a2f5cb6511419c502beb093f3671b/MainframeAnalysisOptions.png)
+![Required analysis option "Data to generate"](https://github.com/joseartero/com.castsoftware.labs.cobol.linkmovedata/blob/26c9e69c2597c775897bb8748e96be68fa39ad07/MainframeAnalysisOptions.png)
 
 <a name="Operation"></a>
 # Operation instructions
