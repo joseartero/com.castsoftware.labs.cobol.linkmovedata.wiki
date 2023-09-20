@@ -91,7 +91,7 @@ New links will be created.
 <a name="graphical"></a>
 ## Sample graphical view in Imaging
 
-![Sample graphical view showing the referencing and referenced data](https://github.com/joseartero/com.castsoftware.labs.cobol.callusingdata/blob/53bbdb5ae340f7e86c1ddc8dc1d5f61f3d8e5240/LinksCreatedView.png)
+![Sample graphical view showing the referencing and referenced data](https://github.com/joseartero/com.castsoftware.labs.cobol.linkmovedata/blob/b5d03b4de1b5b4deff57dfcfe383663d10da7709/LinkCreatedView.png)
 
 
 <a name="rules"></a>
