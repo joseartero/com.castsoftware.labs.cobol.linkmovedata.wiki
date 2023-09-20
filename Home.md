@@ -75,7 +75,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 * Check the logs described below:   
 Application Extension log : check for any syntax error (Python Traceback) and report on number of links created.
 
-![Sample log with correct execution and links found](https://github.com/joseartero/com.castsoftware.labs.cobol.linkmovedata/blob/26c9e69c2597c775897bb8748e96be68fa39ad07/LogFileSample.png)
+![Sample log with correct execution and links found](https://github.com/joseartero/com.castsoftware.labs.cobol.linkmovedata/blob/fc1c59200ab86dddbd5225ef7e889f2dfaa739f7/LogFileSample.png)
 
 <a name="expect"></a>
 # What results can you expect?
