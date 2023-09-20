@@ -85,7 +85,7 @@ New links will be created.
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| Aw              | Cobol Data      | Cobol Data      |  Access-write link between the source and the target Cobol Data items involved in a MOVE statement |
+| Aw              | Cobol Data      | Cobol Data      |  Access-write link(s) between the source and the target Cobol Data item(s) involved in a MOVE statement |
 
 <a name="graphical"></a>
 ## Sample graphical view in Imaging
