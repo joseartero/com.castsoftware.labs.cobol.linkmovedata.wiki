@@ -52,7 +52,6 @@ Once registered, this extension is integrated to the normal process of CAST Anal
 
 Configuration requirements: 
 - One of the "Save data..." option has to be selected in the Mainframe Analysis Configuration as highlighted in yellow on the drop-down list below
-- Note that "Save data found in copybooks" is not needed.
 
 ![Required analysis option "Data to generate"](https://github.com/joseartero/com.castsoftware.labs.cobol.linkmovedata/blob/26c9e69c2597c775897bb8748e96be68fa39ad07/MainframeAnalysisOptions.png)
 
